@@ -8,6 +8,7 @@ venv/
 # Environnement & Configuration
 .env
 .DS_Store
+*.log
 
 # Tests & Coverage
 .pytest_cache/
@@ -17,3 +18,23 @@ htmlcov/
 # Projet - Fichiers générés
 generated/
 pocs/*/output/
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Java
+.gradle/
+build/
+target/
+*.class
+*.jar
+
+# Outils Python
+.mypy_cache/
+.ruff_cache/
+
+# IDEs
+.vscode/
+.idea/
