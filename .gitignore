@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Environnement & Configuration
+.env
+.DS_Store
+
+# Tests & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Projet - Fichiers générés
+generated/
+pocs/*/output/

@@ -1,0 +1,47 @@
+# AI-Agent Software Engineering Assistant - Python Dependencies
+
+# Core Agent Framework
+langgraph==0.2.20
+langchain==0.3.0
+langchain-openai==0.2.0
+langchain-community==0.3.0
+langchain-core==0.3.0
+
+# LLM Providers
+openai==1.51.0
+anthropic==0.39.0  # Optional alternative
+
+# Vector Database
+chromadb==0.5.5
+sentence-transformers==3.1.1
+
+# Data Processing
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# File & Document Processing
+PyYAML==6.0.2
+markdown==3.7
+
+# Testing
+pytest==8.3.3
+pytest-cov==5.0.0
+pytest-asyncio==0.24.0
+
+# Code Quality
+pylint==3.3.1
+black==24.8.0
+mypy==1.11.2
+flake8==7.1.1
+
+# Utilities
+requests==2.32.3
+tenacity>=8.1.0,<9.0.0  # Retry logic (compatible with langchain)
+colorama==0.4.6  # Colored terminal output
+tqdm==4.66.5  # Progress bars
+
+# Development
+ipython==8.28.0
+jupyter==1.1.1
+

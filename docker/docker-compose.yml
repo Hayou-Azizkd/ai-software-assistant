@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  # Main AI Agent Application
+  ai-agent-app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: ai-agent-assistant
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - MODEL_NAME=${MODEL_NAME:-gpt-4}
+      - TEMPERATURE=${TEMPERATURE:-0.0}
+      - CHROMA_HOST=chromadb
+      - CHROMA_PORT=8000
+    volumes:
+      - ../src:/app/src
+      - ../data:/app/data
+      - ../pocs:/app/pocs
+      - ../logs:/app/logs
+    depends_on:
+      - chromadb
+    networks:
+      - ai-agent-network
+    stdin_open: true
+    tty: true
+
+  # ChromaDB Vector Database
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: ai-agent-chromadb
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma-data:/chroma/chroma
+    environment:
+      - ANONYMIZED_TELEMETRY=False
+    networks:
+      - ai-agent-network
+
+networks:
+  ai-agent-network:
+    driver: bridge
+
+volumes:
+  chroma-data:
+    driver: local
+

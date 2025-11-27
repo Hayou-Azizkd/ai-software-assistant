@@ -1,0 +1,88 @@
+Hotel Booking and Management System
+
+Build a complete Hotel Booking and Management System for hospitality businesses.
+
+Core Features:
+
+1. Room Management
+   - Room inventory with types (single, double, suite, etc.)
+   - Room amenities and features
+   - Room status (available, occupied, maintenance)
+   - Housekeeping schedule
+   - Room pricing by season
+   - Room photos and virtual tours
+
+2. Reservation System
+   - Online booking portal
+   - Check-in/check-out date selection
+   - Room availability search
+   - Booking confirmation
+   - Reservation modification
+   - Cancellation with policy enforcement
+   - Group booking support
+
+3. Guest Management
+   - Guest registration
+   - Guest profiles and preferences
+   - ID verification
+   - Loyalty program membership
+   - Guest history tracking
+   - VIP guest handling
+
+4. Check-in/Check-out
+   - Express check-in
+   - Digital key assignment
+   - Deposit collection
+   - Room upgrade offers
+   - Late check-out requests
+   - Express check-out
+
+5. Billing & Payments
+   - Room charges
+   - Additional services billing
+   - Mini-bar charges
+   - Restaurant charges
+   - Multiple payment methods
+   - Invoice generation
+   - Corporate billing
+
+6. Housekeeping Management
+   - Room cleaning schedule
+   - Task assignment
+   - Cleaning status updates
+   - Inventory (linens, toiletries)
+   - Maintenance requests
+   - Quality inspection
+
+7. Front Desk Operations
+   - Walk-in handling
+   - Guest requests
+   - Wake-up call scheduling
+   - Message handling
+   - Lost and found
+   - Concierge services
+
+8. Restaurant & Services
+   - Room service ordering
+   - Restaurant reservations
+   - Spa booking
+   - Activity booking
+   - Transportation arrangement
+   - Laundry service
+
+9. Reporting & Analytics
+   - Occupancy reports
+   - Revenue per available room (RevPAR)
+   - Guest satisfaction metrics
+   - Booking source analysis
+   - Seasonal trends
+   - Financial reports
+
+Technical Requirements:
+- Real-time availability updates
+- Channel manager integration (Booking.com, Expedia)
+- Mobile app for guests
+- Multi-property support
+- Payment gateway integration
+- Email/SMS notifications
+
