@@ -1,0 +1,57 @@
+Hospital Management System
+
+Build a comprehensive Hospital Management System that streamlines healthcare operations and improves patient care.
+
+Core Features:
+
+1. Patient Management
+   - Patient registration with demographics and medical history
+   - Patient search and record retrieval
+   - Emergency contact management
+   - Insurance information tracking
+
+2. Doctor & Staff Management
+   - Doctor profiles with specializations
+   - Nurse and staff scheduling
+   - Shift management and availability tracking
+   - Department assignment
+
+3. Appointment System
+   - Online appointment booking
+   - Doctor availability calendar
+   - Appointment reminders (email/SMS)
+   - Walk-in queue management
+   - Rescheduling and cancellation
+
+4. Electronic Medical Records (EMR)
+   - Patient medical history
+   - Diagnosis and treatment records
+   - Lab test results integration
+   - Prescription history
+   - Allergy and medication alerts
+
+5. Billing & Insurance
+   - Invoice generation
+   - Insurance claim processing
+   - Payment tracking
+   - Financial reports
+
+6. Pharmacy Integration
+   - Prescription management
+   - Drug inventory tracking
+   - Drug interaction warnings
+   - Refill management
+
+7. Laboratory Module
+   - Test ordering system
+   - Sample tracking
+   - Result entry and validation
+   - Report generation
+
+Technical Requirements:
+- Secure patient data (HIPAA compliance considerations)
+- Role-based access control
+- Audit logging for all medical records
+- RESTful API for integration
+- Support for multiple departments
+

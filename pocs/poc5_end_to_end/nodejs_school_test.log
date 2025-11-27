@@ -1,0 +1,19 @@
+=========================================
+PoC #5: school (node)
+=========================================
+Input:  data/examples/briefs/school_management.txt
+Output: pocs/poc5_end_to_end/output/school
+
+Starting Full Orchestrated Workflow...
+This may take 5-10 minutes...
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/balde/Desktop/MGL7320_AI_Assistant/src/run_poc.py", line 7, in <module>
+    from src.orchestrator.coordinator import OrchestratorAgent
+  File "/Users/balde/Desktop/MGL7320_AI_Assistant/src/orchestrator/coordinator.py", line 7, in <module>
+    from src.agents.requirements_engineer import RequirementsEngineerAgent
+  File "/Users/balde/Desktop/MGL7320_AI_Assistant/src/agents/requirements_engineer.py", line 7, in <module>
+    from langchain_openai import ChatOpenAI
+ModuleNotFoundError: No module named 'langchain_openai'

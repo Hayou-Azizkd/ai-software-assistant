@@ -1,0 +1,69 @@
+School Management System
+
+Build a modern School Management System to digitize educational institution operations.
+
+Core Features:
+
+1. Student Management
+   - Student enrollment and registration
+   - Student profiles with academic history
+   - Class/grade assignment
+   - Student ID generation
+   - Transfer and graduation tracking
+
+2. Teacher Management
+   - Teacher profiles and qualifications
+   - Subject assignment
+   - Class schedule management
+   - Performance tracking
+   - Leave management
+
+3. Course & Curriculum
+   - Course catalog management
+   - Curriculum planning
+   - Syllabus management
+   - Learning objectives tracking
+   - Prerequisite management
+
+4. Class Scheduling
+   - Timetable generation
+   - Room allocation
+   - Teacher availability matching
+   - Conflict detection
+   - Substitute teacher assignment
+
+5. Attendance System
+   - Daily attendance tracking
+   - Absence notifications to parents
+   - Attendance reports
+   - Late arrival tracking
+   - Attendance statistics
+
+6. Grade Management
+   - Assignment and exam creation
+   - Grade entry and calculation
+   - GPA computation
+   - Report card generation
+   - Progress tracking
+
+7. Parent Portal
+   - View child's grades and attendance
+   - Communication with teachers
+   - Fee payment status
+   - Event notifications
+   - Parent-teacher meeting scheduling
+
+8. Fee Management
+   - Fee structure definition
+   - Invoice generation
+   - Payment tracking
+   - Scholarship management
+   - Financial reports
+
+Technical Requirements:
+- Multi-tenant support (multiple schools)
+- Role-based access (admin, teacher, student, parent)
+- Mobile-friendly interface
+- Notification system (email, SMS, push)
+- Data export for reporting
+

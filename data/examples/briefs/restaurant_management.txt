@@ -1,0 +1,85 @@
+Restaurant Management System
+
+Build a comprehensive Restaurant Management System for modern food service operations.
+
+Core Features:
+
+1. Menu Management
+   - Menu item creation with descriptions and prices
+   - Category organization (appetizers, mains, desserts, drinks)
+   - Daily specials management
+   - Dietary information (vegetarian, vegan, gluten-free)
+   - Ingredient tracking
+   - Seasonal menu updates
+
+2. Order Management
+   - Dine-in order taking
+   - Takeout orders
+   - Delivery order processing
+   - Order modification
+   - Split bill functionality
+   - Order status tracking
+
+3. Table Management
+   - Table layout configuration
+   - Reservation system
+   - Walk-in queue management
+   - Table status (available, occupied, reserved)
+   - Waitlist management
+   - Table assignment
+
+4. Kitchen Display System
+   - Order queue display
+   - Preparation time tracking
+   - Order priority management
+   - Station-based order routing
+   - Order completion notification
+
+5. Inventory Management
+   - Ingredient stock tracking
+   - Low stock alerts
+   - Supplier management
+   - Purchase order creation
+   - Waste tracking
+   - Cost analysis
+
+6. Staff Management
+   - Employee profiles
+   - Shift scheduling
+   - Time clock (clock in/out)
+   - Role assignments (server, cook, manager)
+   - Tip management
+   - Performance tracking
+
+7. Payment Processing
+   - Multiple payment methods
+   - Bill splitting
+   - Tip calculation
+   - Receipt generation
+   - End-of-day reconciliation
+   - Refund processing
+
+8. Customer Management
+   - Customer profiles
+   - Loyalty program
+   - Order history
+   - Preferences and allergies
+   - Birthday/anniversary tracking
+   - Feedback collection
+
+9. Reporting & Analytics
+   - Daily sales reports
+   - Popular items analysis
+   - Peak hours identification
+   - Staff performance
+   - Inventory cost reports
+   - Profit margins
+
+Technical Requirements:
+- Real-time order synchronization
+- Offline mode capability
+- Kitchen printer integration
+- POS terminal support
+- Mobile ordering integration
+- Multi-location support
+
