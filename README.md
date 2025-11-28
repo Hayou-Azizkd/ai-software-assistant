@@ -79,7 +79,7 @@ graph TD
 
 ---
 
-## 🚀 Installation rapide
+## Installation rapide
 
 ### Prérequis
 
@@ -99,7 +99,7 @@ cd mgl7320-20253-proj-equipe-ai-software-assistant_e4
 echo 'OPENAI_API_KEY=sk-proj-VOTRE-CLE-ICI' > .env
 ```
 
-> ⚠️ Remplacez `sk-proj-VOTRE-CLE-ICI` par votre vraie clé API
+> Remplacez `sk-proj-VOTRE-CLE-ICI` par votre vraie clé API
 
 ### Étape 3 : Créer l'environnement virtuel et installer les dépendances
 
@@ -169,7 +169,7 @@ bash run.sh hospital python --skip-tests
 
 ---
 
-## 🧪 Preuves de concept (PoC)
+## Preuves de concept (PoC)
 
 Le projet inclut **5 PoCs fonctionnels** démontrant la faisabilité technique :
 
@@ -264,7 +264,7 @@ Le flag `--skip-tests` permet de générer les fichiers de test sans les exécut
 
 ---
 
-## 🛠 Technologies utilisées
+## Technologies utilisées
 
 | Catégorie            | Technologie            | Justification                              |
 | -------------------- | ---------------------- | ------------------------------------------ |
@@ -277,7 +277,7 @@ Le flag `--skip-tests` permet de générer les fichiers de test sans les exécut
 
 ---
 
-## 💡 Décisions de conception
+## Décisions de conception
 
 ### Pourquoi LangGraph plutôt que Deep Agents ou CrewAI ?
 
@@ -301,7 +301,7 @@ Le flag `--skip-tests` permet de générer les fichiers de test sans les exécut
 
 ---
 
-## ⚠️ Limitations connues
+## Limitations connues
 
 | Limitation                 | Description                                             |
 | -------------------------- | ------------------------------------------------------- |
@@ -310,7 +310,7 @@ Le flag `--skip-tests` permet de générer les fichiers de test sans les exécut
 | **Coût API**               | ~$2-5 par workflow complet (PoC 5)                      |
 | **Récupération d'erreurs** | Retry manuel en cas d'échec API                         |
 
-### Ce qui fonctionne bien ✅
+### Ce qui fonctionne bien
 
 - Génération domain-agnostic (7 domaines testés)
 - Fichiers réels exécutables (pas juste markdown)
@@ -320,7 +320,7 @@ Le flag `--skip-tests` permet de générer les fichiers de test sans les exécut
 
 ---
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```
 MGL7320_AI_Assistant/
@@ -348,26 +348,26 @@ MGL7320_AI_Assistant/
 
 ---
 
-## 📖 Documentation additionnelle
+## Documentation additionnelle
 
 - [`pocs/*/README.md`](./pocs/) — Documentation détaillée de chaque PoC
 - [`SETUP_GUIDE.md`](./SETUP_GUIDE.md) — Guide d'installation détaillé
 
 ---
 
-## 📄 Licence
+## Licence
 
 Projet académique — MGL7320, UQÀM, Automne 2025.
 
 ---
 
-## 🙏 Remerciements
+<!-- ## 🙏 Remerciements
 
 - **LangChain/LangGraph** — Framework d'orchestration d'agents
 - **OpenAI** — API GPT-4
-- **Prof. Laurent Magnin** — Encadrement et spécifications du projet
+- **Prof. Laurent Magnin** — Encadrement et spécifications du projet -->
 
----
+<!-- --- -->
 
 <div align="center">
 
