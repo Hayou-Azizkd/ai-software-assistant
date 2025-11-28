@@ -84,62 +84,87 @@ graph TD
 ### Prérequis
 
 - Python 3.10+
-- Docker 24+ (optionnel)
 - Clé API OpenAI ([obtenir ici](https://platform.openai.com/api-keys))
 
-### Installation
+### Étape 1 : Cloner et accéder au projet
 
 ```bash
-# 1. Cloner le dépôt
 git clone git@github.com:uqam-lomagnin/mgl7320-20253-proj-equipe-ai-software-assistant_e4.git
 cd mgl7320-20253-proj-equipe-ai-software-assistant_e4
+```
 
-# 2. Configurer l'environnement
-cp .env.example .env
-# Éditer .env et ajouter OPENAI_API_KEY
+### Étape 2 : Configurer la clé API OpenAI
 
-# 3. Installer les dépendances (avec uv - recommandé)
+```bash
+echo 'OPENAI_API_KEY=sk-proj-VOTRE-CLE-ICI' > .env
+```
+
+> ⚠️ Remplacez `sk-proj-VOTRE-CLE-ICI` par votre vraie clé API
+
+### Étape 3 : Créer l'environnement virtuel et installer les dépendances
+
+```bash
+# Installer uv (gestionnaire de packages rapide)
 curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Créer l'environnement virtuel et installer
 uv venv
-source .venv/bin/activate  # Pour bash/zsh
+source .venv/bin/activate       # Bash/Zsh
 # OU
-source .venv/bin/activate.fish  # Pour fish shell
+source .venv/bin/activate.fish  # Fish shell
 
 uv pip install -e .
-
 ```
 
-### Activation rapide de l'environnement virtuel
+### Étape 4 : Vérifier l'installation
 
 ```bash
-# Bash/Zsh
-source .venv/bin/activate
-
-# Fish shell
-source .venv/bin/activate.fish
-
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
+bash verify_setup.sh
 ```
 
-```bash
-# 1. Activer l'environnement virtuel
-source .venv/bin/activate        # bash/zsh
-source .venv/bin/activate.fish   # fish shell
+> Tous les ✓ doivent être verts
 
-# 2. Générer un projet complet
+### Étape 5 : Exécuter le PoC #5 (End-to-End)
+
+```bash
 cd pocs/poc5_end_to_end
 
+# Choisir un domaine et un langage :
+bash run.sh hospital python --skip-tests    # ~2-3 min
+# OU
+bash run.sh school python --skip-tests
+# OU
+bash run.sh ecommerce python --skip-tests
+```
 
-# Node.js / python
-bash run.sh school python
+### Résultat attendu
 
-# Node.js / TypeScript
-bash run.sh school node --skip-tests
+```
+=========================================
+PoC #5 Complete!
+=========================================
+✓ Complete! Generated at: pocs/poc5_end_to_end/output/hospital
 
-# Java
-bash run.sh hospital java --skip-tests
+Generated artifacts:
+  - requirements.md      # Exigences structurées
+  - architecture.md      # Architecture + diagrammes Mermaid
+  - src/                 # Code Python (models, services, tests)
+  - deployment/          # Dockerfile, docker-compose, CI/CD
+```
 
+### Commandes Résumées (Copier-Coller)
+
+```bash
+# Setup complet (une seule fois)
+git clone git@github.com:uqam-lomagnin/mgl7320-20253-proj-equipe-ai-software-assistant_e4.git
+cd mgl7320-20253-proj-equipe-ai-software-assistant_e4
+echo 'OPENAI_API_KEY=sk-proj-VOTRE-CLE' > .env
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv venv && source .venv/bin/activate && uv pip install -e .
+
+# Exécution de la démo
+cd pocs/poc5_end_to_end
+bash run.sh hospital python --skip-tests
 ```
 
 ---
@@ -151,29 +176,19 @@ Le projet inclut **5 PoCs fonctionnels** démontrant la faisabilité technique :
 ### PoC 1: Workflow complet (End-to-End)
 
 ```bash
-# Before this make sure to be at the root of the project else cd to to project.
-echo $VIRTUAL_ENV
-
-# 1. Activer l'environnement virtuel d'abord
-source .venv/bin/activate        # bash/zsh
-# OU
-source .venv/bin/activate.fish   # fish shell
-
-# 2. Générer un projet complet
 cd pocs/poc5_end_to_end
 
-# Python avec tests ignorés (recommandé)
+# Python
 bash run.sh school python --skip-tests
 # Sortie: requirements.md, architecture.md, src/, deployment/
 
-# Node.js/TypeScript avec tests ignorés (recommandé)
+# Node.js/TypeScript
 bash run.sh school node --skip-tests
 # Sortie: package.json, tsconfig.json, src/*.ts, tests/*.test.ts
 
-# Java avec tests ignorés (recommandé)
+# Java
 bash run.sh hospital java --skip-tests
 # Sortie: build.gradle, src/main/java/, src/test/java/
-
 ```
 
 **Démontre :** Collaboration autonome de tous les agents pour générer un projet complet.
